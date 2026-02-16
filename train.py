@@ -20,10 +20,7 @@ def train_model():
         num_train_epochs=3,
         learning_rate=2e-5,
         logging_steps=100,
-        save_total_limit=2,
-        evaluation_strategy="epoch",
-        save_strategy="epoch",
-        load_best_model_at_end=True
+        save_total_limit=2
     )
     
     trainer = Trainer(

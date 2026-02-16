@@ -11,7 +11,7 @@ torch.manual_seed(seed)
 np.random.seed(seed)
 random.seed(seed)
 
-train_df = df[:2000]
+train_df = df[:2000].copy()
 
 train_df.drop("2401",axis=1,inplace=True)
 train_df.drop("Borderlands",axis=1,inplace=True)
